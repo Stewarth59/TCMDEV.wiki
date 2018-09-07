@@ -8,13 +8,13 @@ On Continue this will call the input page.
 A navigation bar will allow you to access a request tracking page or a help page.
 
 Relevant HTML files:-
-Indexpage
-Page
-Trackpage
-Success
+Indexpage,
+Page,
+Trackpage,
+Success,
 
 .jpg images
-LIT 
+LIT,
 RequestIT
 
 Practice pages
