@@ -18,5 +18,6 @@ LIT,
 RequestIT
 
 Practice pages
-Requestinput, Requestinputnew
+Requestinput, Requestinputnew, Requestdetail
+
 
